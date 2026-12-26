@@ -1,0 +1,29 @@
+{
+  "kind": "bus",
+  "map": {
+    "bm305_o305_city_bus": "o305"
+  },
+  "profiles": {
+    "o305": {
+      "side": [
+        77,
+        71,
+        52,
+        67,
+        53,
+        44,
+        56,
+        41,
+        189,
+        41,
+        194,
+        45,
+        195,
+        67
+      ],
+      "references": [
+        "https://www.bus-bild.de/bild/bustypen~stadtbusse~mercedes-benz-o-305-stadtversion/220737/eswe-verkehr-mercedes-benz-o305-oldtimer.html"
+      ]
+    }
+  }
+}

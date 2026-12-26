@@ -251,6 +251,8 @@ def generate(distant):
     group='body';groups=defaultdict(list);far=distant
     shell();fittings();wheels()
     name='lod1' if far else 'main'
+    from refit import refit
+    refit(BUS.name,name,groups)
     items=[(key,*[np.concatenate(a) for a in zip(*lst)],0) for key,lst in groups.items()]
     path=BUS/(name+'.nmf')
     print(name,[(i[0],len(i[1])) for i in items],save(path,[MAT],items))

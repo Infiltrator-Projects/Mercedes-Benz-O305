@@ -14,8 +14,8 @@ The design became the basis for a family of route buses. The O 307 took the conc
 
 ## Installation
 
-1. [Download 900000305.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-O305/raw/refs/heads/main/production/900000305.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000305.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-O305/raw/refs/heads/main/production/900000305.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000305/workshopconfig.ini`.
 
 ## Vehicles
